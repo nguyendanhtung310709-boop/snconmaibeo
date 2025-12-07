@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Sinh nhật</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Hiệu ứng pháo giấy -->
+    <div class="confetti"></div>
+
+    <h1 class="title">snvv mai iu 💗</h1>
+
+    <p class="subtitle">ấn vào để xem 540 ngày địa ngục của tminh</p>
+
+    <div class="photos">
+        <div class="photo-box" onclick="location.href='page1.html'">
+            <img src="images/p1.jpeg" class="photo">
+            <p class="caption">chương 1 : khi nàng nhỏ vớ dc tôi trên cái bài đăng fb dfgdfg đó</p>
+        </div>
+
+        <div class="photo-box" onclick="location.href='page2.html'">
+            <img src="images/p2.jpeg" class="photo">
+            <p class="caption">chương 2 : bắt đầu thấy những điều chấu chí của nhau </p>
+        </div>
+
+        <div class="photo-box" onclick="location.href='page3.html'">
+            <img src="images/p3.jpeg" class="photo">
+            <p class="caption">chương 3 : làm tan nát chái chim nhau</p>
+        </div>
+
+        <div class="photo-box" onclick="location.href='page4.html'">
+            <img src="images/p4.jpeg" class="photo">
+            <p class="caption">chương 4 : bh btao hp vai l mấy con gà bit j</p>
+        </div>
+    </div>
+
+    <!-- Thư viện confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <!-- Script bắn confetti -->
+    <script>
+        // Bắn 1 phát lúc mở trang
+        confetti({
+            particleCount: 200,
+            spread: 120,
+            origin: { y: 0.6 }
+        });
+
+        // Tự bắn thêm vài phát cho vui
+        setTimeout(() => {
+            confetti({
+                particleCount: 150,
+                spread: 100,
+                origin: { y: 0.6 }
+            });
+        }, 800);
+
+        setTimeout(() => {
+            confetti({
+                particleCount: 180,
+                spread: 140,
+                origin: { y: 0.4 }
+            });
+        }, 1500);
+    </script>
+
+</body>
+</html>
